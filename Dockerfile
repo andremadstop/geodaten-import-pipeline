@@ -1,7 +1,7 @@
 # Basis-Image über den Digest festgeschrieben, Python-Pakete mit Prüfsummen; Debian-Pakete (unzip) kommen aus dem
 # Paketstand zum Bauzeitpunkt, der Build ist also nicht bitgenau wiederholbar.
 # Aktualisieren: Digest erneuern (Dependabot macht dazu einen Pull Request), dann pruefen.sh.
-FROM python:3.12-slim@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 # Keine .pyc-Dateien (das Dateisystem des Containers ist im Betrieb nur lesbar, siehe docker-compose.yml)
 # und Ausgaben ungepuffert, damit Protokollzeilen sofort im Journal bzw. in `docker compose logs` stehen
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
